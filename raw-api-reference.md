@@ -168,7 +168,7 @@ match result:
 </details>
 
 <details>
-<summary><code>def run_search(engine: str, *, q: str | None = None, search_query: str | None = None, api_key: str | None = None, location: str | None = None, gl: str | None = None, hl: str | None = None, device: DeviceRunSearchOrStr | None = None, no_cache: bool | None = None, async_: bool | None = None, output: OutputRunSearchOrStr | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], RawError]</code></summary>
+<summary><code>def run_search(engine: str, *, q: str | None = None, search_query: str | None = None, api_key: str | None = None, location: str | None = None, gl: str | None = None, hl: str | None = None, device: DeviceOrStr | None = None, no_cache: bool | None = None, async_: bool | None = None, output: OutputOrStr | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], RawError]</code></summary>
 
 <dl>
 <dd>
@@ -227,10 +227,10 @@ match result:
 | <code>location</code> | <code>str \| None</code> | Geographic origin for the search.<br>**Default**: <code>None</code> |
 | <code>gl</code> | <code>str \| None</code> | Two-letter country code.<br>**Default**: <code>None</code> |
 | <code>hl</code> | <code>str \| None</code> | Two-letter language code.<br>**Default**: <code>None</code> |
-| <code>device</code> | <code>[DeviceRunSearchOrStr](serpapi/models/enums/device_run_search.py) \| None</code> | Device type to emulate.<br>**Default**: <code>None</code> |
+| <code>device</code> | <code>[DeviceOrStr](serpapi/models/enums/device.py) \| None</code> | Device type to emulate.<br>**Default**: <code>None</code> |
 | <code>no_cache</code> | <code>bool \| None</code> | Force fresh (uncached) results.<br>**Default**: <code>None</code> |
 | <code>async_</code> | <code>bool \| None</code> | Submit asynchronously and retrieve results later.<br>**Default**: <code>None</code> |
-| <code>output</code> | <code>[OutputRunSearchOrStr](serpapi/models/enums/output_run_search.py) \| None</code> | Response format.<br>**Default**: <code>None</code> |
+| <code>output</code> | <code>[OutputOrStr](serpapi/models/enums/output.py) \| None</code> | Response format.<br>**Default**: <code>None</code> |
 | <code>request_options</code> | <code>[RequestOptionsOrDict](serpapi/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>

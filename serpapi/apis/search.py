@@ -17,8 +17,8 @@ from ..core import (
     raw_error_response,
     unwrap,
 )
-from ..models.enums.device_run_search import DeviceRunSearchOrStr
-from ..models.enums.output_run_search import OutputRunSearchOrStr
+from ..models.enums.device import DeviceOrStr
+from ..models.enums.output import OutputOrStr
 from ..server.server import Server
 
 
@@ -52,10 +52,10 @@ class Search:
         location: str | None = None,
         gl: str | None = None,
         hl: str | None = None,
-        device: DeviceRunSearchOrStr | None = None,
+        device: DeviceOrStr | None = None,
         no_cache: bool | None = None,
         async_: bool | None = None,
-        output: OutputRunSearchOrStr | None = None,
+        output: OutputOrStr | None = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> dict[str, Any]:
         """Runs a real-time search against the engine specified by the ``engine`` query parameter. Supports Google,
@@ -136,10 +136,10 @@ class AsyncSearch:
         location: str | None = None,
         gl: str | None = None,
         hl: str | None = None,
-        device: DeviceRunSearchOrStr | None = None,
+        device: DeviceOrStr | None = None,
         no_cache: bool | None = None,
         async_: bool | None = None,
-        output: OutputRunSearchOrStr | None = None,
+        output: OutputOrStr | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> dict[str, Any]:
         """Runs a real-time search against the engine specified by the ``engine`` query parameter. Supports Google,
@@ -222,10 +222,10 @@ class SearchWithRawResponse(SecuredRawResponse[RawClient, Server, AuthSchemes]):
         location: str | None = None,
         gl: str | None = None,
         hl: str | None = None,
-        device: DeviceRunSearchOrStr | None = None,
+        device: DeviceOrStr | None = None,
         no_cache: bool | None = None,
         async_: bool | None = None,
-        output: OutputRunSearchOrStr | None = None,
+        output: OutputOrStr | None = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ApiResult[dict[str, Any], RawError]:
         """Runs a real-time search against the engine specified by the ``engine`` query parameter. Supports Google,
@@ -260,10 +260,10 @@ class SearchWithRawResponse(SecuredRawResponse[RawClient, Server, AuthSchemes]):
                 param[str | None]("location", location),
                 param[str | None]("gl", gl),
                 param[str | None]("hl", hl),
-                param[DeviceRunSearchOrStr | None]("device", device),
+                param[DeviceOrStr | None]("device", device),
                 param[bool | None]("no_cache", no_cache),
                 param[bool | None]("async", async_),
-                param[OutputRunSearchOrStr | None]("output", output),
+                param[OutputOrStr | None]("output", output),
             ],
             auth_scheme=self._auth.api_key,
             decoder=json_decoder[dict[str, Any]],
@@ -306,10 +306,10 @@ class AsyncSearchWithRawResponse(SecuredRawResponse[AsyncRawClient, Server, Asyn
         location: str | None = None,
         gl: str | None = None,
         hl: str | None = None,
-        device: DeviceRunSearchOrStr | None = None,
+        device: DeviceOrStr | None = None,
         no_cache: bool | None = None,
         async_: bool | None = None,
-        output: OutputRunSearchOrStr | None = None,
+        output: OutputOrStr | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ApiResult[dict[str, Any], RawError]:
         """Runs a real-time search against the engine specified by the ``engine`` query parameter. Supports Google,
@@ -344,10 +344,10 @@ class AsyncSearchWithRawResponse(SecuredRawResponse[AsyncRawClient, Server, Asyn
                 param[str | None]("location", location),
                 param[str | None]("gl", gl),
                 param[str | None]("hl", hl),
-                param[DeviceRunSearchOrStr | None]("device", device),
+                param[DeviceOrStr | None]("device", device),
                 param[bool | None]("no_cache", no_cache),
                 param[bool | None]("async", async_),
-                param[OutputRunSearchOrStr | None]("output", output),
+                param[OutputOrStr | None]("output", output),
             ],
             auth_scheme=self._auth.api_key,
             decoder=async_json_decoder[dict[str, Any]],

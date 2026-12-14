@@ -21,7 +21,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 - **Route**: `GET /search`
 - **Auth**: `api_key`
-- **Signature**: `def run_search(engine: str, *, q: str | None = None, search_query: str | None = None, api_key: str | None = None, location: str | None = None, gl: str | None = None, hl: str | None = None, device: DeviceRunSearchOrStr | None = None, no_cache: bool | None = None, async_: bool | None = None, output: OutputRunSearchOrStr | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def run_search(engine: str, *, q: str | None = None, search_query: str | None = None, api_key: str | None = None, location: str | None = None, gl: str | None = None, hl: str | None = None, device: DeviceOrStr | None = None, no_cache: bool | None = None, async_: bool | None = None, output: OutputOrStr | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `engine`
 - **Params**: `engine` — query · `q` — query · `search_query` — query · `api_key` — query · `location` — query · `gl` — query · `hl` — query · `device` — query · `no_cache` — query · `async_` — query `async` · `output` — query
 - **Returns (parsed)**: `dict[str, Any]`
@@ -30,6 +30,6 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 | Type | Source |
 | --- | --- |
-| `DeviceRunSearchOrStr` | `serpapi/models/enums/device_run_search.py` |
-| `OutputRunSearchOrStr` | `serpapi/models/enums/output_run_search.py` |
+| `DeviceOrStr` | `serpapi/models/enums/device.py` |
+| `OutputOrStr` | `serpapi/models/enums/output.py` |
 

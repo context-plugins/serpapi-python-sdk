@@ -232,7 +232,7 @@ Sub-pages chunk per `###` block: each block is self-contained given the table ab
 | Group | Count | Directory (module = `<type_name>.py`) |
 | --- | --- | --- |
 | Models (`SdkBaseModel` pydantic classes) | 2 | `serpapi/models/` |
-| Enums (`Enum` over `str`) — Python member names + wire values | 4 | `serpapi/models/enums/` |
+| Enums (`Enum` over `str`) — Python member names + wire values | 2 | `serpapi/models/enums/` |
 
 Conventions: a model is a `SdkBaseModel` (pydantic) class; in this SDK every field's wire name is its Python name — no field carries a `Field(alias=…)`. An omittable field is annotated `Optional[T]` and defaults to `UNSET`, and one that may also be explicitly null is `OptionalNullable[T]`; both come from `core` and neither is `typing.Optional` — there is no `None` arm unless the spec declared the property nullable, so passing `None` to the first is a type error rather than a value that serializes.
 
